@@ -1,5 +1,7 @@
 # Okta API Access Management — SE Enablement App
 
+Deployed via GitHub → Vercel auto-deploy.
+
 An interactive internal tool for Okta Sales Engineers to learn, demo, and prep for API Access Management conversations.
 
 ## What's Inside
